@@ -1,0 +1,20 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testes, demo, gráfico e CLI
+        run: |
+          chmod +x bin/ara575
+          ./bin/ara575 --version
+          python3 -m unittest discover -s tests -v
+          ./bin/ara575 demo
+          ./bin/ara575 grafico /tmp/grafico-575.svg
+          diff assets/grafico.svg /tmp/grafico-575.svg
+          ./bin/ara575 analisar exemplo/canal.json
