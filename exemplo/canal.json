@@ -1,0 +1,30 @@
+{
+  "canal": "NoiteSemFim (fictício)",
+  "seguidores_inicio": 18400,
+  "seguidores_fim": 21350,
+  "lives": [
+    {
+      "titulo": "Jogando com inscritos",
+      "data": "2026-12-05",
+      "duracao_min": 240,
+      "pico": 2610,
+      "media": 1730,
+      "novos_seguidores": 980
+    },
+    {
+      "titulo": "Maratona beneficente",
+      "data": "2026-12-12",
+      "duracao_min": 480,
+      "pico": 3950,
+      "media": 2240,
+      "novos_seguidores": 920
+    }
+  ],
+  "clipes": [
+    {
+      "titulo": "O salto impossível",
+      "visualizacoes": 88400,
+      "duracao_s": 32
+    }
+  ]
+}
