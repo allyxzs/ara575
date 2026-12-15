@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="366" viewBox="0 0 780 366">
+<rect width="780" height="366" fill="#12121a"/>
+<text x="24" y="38" font-family="sans-serif" font-size="19" font-weight="bold" fill="#f0f0f5">ARA 575 · Espectadores por live: pico × média (demo)</text>
+<text x="24" y="84" font-family="sans-serif" font-size="13" font-weight="bold" fill="#f0f0f5">Zerando o chefão final (2026-11-21)</text>
+<rect x="24" y="90" width="186" height="13" fill="#e63946"/><text x="216" y="101" font-family="sans-serif" font-size="12" fill="#f0f0f5">pico 1.840</text>
+<rect x="24" y="107" width="113" height="13" fill="#7b5ea7"/><text x="143" y="118" font-family="sans-serif" font-size="12" fill="#f0f0f5">média 1.120</text>
+<text x="24" y="148" font-family="sans-serif" font-size="13" font-weight="bold" fill="#f0f0f5">Speedrun de sábado (2026-11-28)</text>
+<rect x="24" y="154" width="134" height="13" fill="#e63946"/><text x="164" y="165" font-family="sans-serif" font-size="12" fill="#f0f0f5">pico 1.325</text>
+<rect x="24" y="171" width="90" height="13" fill="#7b5ea7"/><text x="120" y="182" font-family="sans-serif" font-size="12" fill="#f0f0f5">média 890</text>
+<text x="24" y="212" font-family="sans-serif" font-size="13" font-weight="bold" fill="#f0f0f5">Jogando com inscritos (2026-12-05)</text>
+<rect x="24" y="218" width="264" height="13" fill="#e63946"/><text x="294" y="229" font-family="sans-serif" font-size="12" fill="#f0f0f5">pico 2.610</text>
+<rect x="24" y="235" width="175" height="13" fill="#7b5ea7"/><text x="205" y="246" font-family="sans-serif" font-size="12" fill="#f0f0f5">média 1.730</text>
+<text x="24" y="276" font-family="sans-serif" font-size="13" font-weight="bold" fill="#f0f0f5">Maratona beneficente (2026-12-12)</text>
+<rect x="24" y="282" width="400" height="13" fill="#e63946"/><text x="430" y="293" font-family="sans-serif" font-size="12" fill="#f0f0f5">pico 3.950</text>
+<rect x="24" y="299" width="227" height="13" fill="#7b5ea7"/><text x="257" y="310" font-family="sans-serif" font-size="12" fill="#f0f0f5">média 2.240</text>
+</svg>
